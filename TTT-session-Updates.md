@@ -1,21 +1,32 @@
 # Welcome to the TTT-session-updates wiki!
-## Table of content
+# Table of Content
 1. [Documents available](#Documents-available)
-2. [Sessions conducted](#Sessions-conducted)
+2. [Sessions Conducted](#Sessions-conducted)
+3. [Upcoming Events](#Upcoming-Events)
 
-### Agenda
-To help the users identify the updates with regards to the TTT sessions conducted bu the Training Team at Numerator
 
-#  Documents Available
-| Name of the document | 
---- |
-| TTT SOP | 
-| TOT Module |
+## Agenda
+To updates users about the TTT timeline and progress
+
+## Documents Available
+| Name of the document |
+---|
+| TOT SOP | 
+| Leadership Profile |
 | Classroom Management |
-| Leadership Styles |
+| Table Topics |
+| Extempore |
 
-## Sessions Conducted 
+## Sessions Conducted
 
-| Total sessions conducted | Total Members trained |
+| Number of sessions | Total Members Trained |
 ---|---
-| 6 | 38 |
+| 6 | 38 
+
+## Upcoming Events
+* ToT SOP with 39 more SMEs
+* TTT Grooming
+* Helping SMEs understand their Leadership Styles
+* Curating a classroom management plans for each training
+
+
